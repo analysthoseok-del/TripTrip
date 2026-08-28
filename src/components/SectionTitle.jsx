@@ -1,0 +1,1 @@
+export default function SectionTitle({title,count}){return <div className="sectionTitle"><div><small>TRAVEL PRODUCTS</small><h2>{title}</h2></div><p>{count}개의 숙소</p></div>}

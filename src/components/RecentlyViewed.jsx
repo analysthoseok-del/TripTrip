@@ -1,0 +1,1 @@
+export default function RecentlyViewed({products}){return <section className="recent"><div className="container"><small>RECENTLY VIEWED</small><h2>최근 본 상품</h2><div>{products.map(p=><article key={p.id}><span className={p.theme}/><b>{p.title}</b></article>)}</div></div></section>}

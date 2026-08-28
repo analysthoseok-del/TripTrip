@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="footer"><div className="container"><div><b>TripTrip</b><p>여행의 취향을 거래하고, 새로운 경험을 발견합니다.</p></div><nav><a>서비스 소개</a><a>이용약관</a><a>개인정보처리방침</a><a>고객센터</a></nav></div></footer>}

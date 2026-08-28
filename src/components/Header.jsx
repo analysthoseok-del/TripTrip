@@ -1,0 +1,1 @@
+export default function Header(){return <header className="header"><div className="container headerIn"><a className="logo" href="/">TripTrip</a><nav><a href="#products">숙박권 구매</a><a href="#mypage">마이 페이지</a></nav><button>로그인</button></div></header>}
